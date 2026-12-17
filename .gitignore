@@ -1,7 +1,7 @@
 # Project-specific local files
 MINE-Mutual-Information-Neural-Estimation--master/
 out/
-report大纲.rtf
+report-outline.rtf
 
 # Python caches
 __pycache__/
